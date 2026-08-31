@@ -1,0 +1,270 @@
+--- a/EDA-kicad/GSM-GPS.kicad_sch
++++ b/EDA-kicad/GSM-GPS.kicad_sch
+@@ -40,7 +40,7 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Datasheet" ""
++			(property "Datasheet" "https://www.quectel.com/content/uploads/2024/03/Quectel_EG25-G_LTE_Standard_Specification_V1.6-1-1.pdf"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -58,6 +58,26 @@
+ 					(hide yes)
+ 				)
+ 			)
++			(property "MPN" "EG25GGC-128-SGNS"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++			(property "MANUFACTURER" "Quectel"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++
++
+ 			(property "MF" "Quectel"
+ 				(at 0 0 0)
+ 				(effects
+@@ -2570,7 +2590,7 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Datasheet" ""
++			(property "Datasheet" "https://www.quectel.com/product/lte-ec25-series/"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -2588,6 +2608,26 @@
+ 					(hide yes)
+ 				)
+ 			)
++			(property "MPN" "EC25VFA-512-STD"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++			(property "MANUFACTURER" "Quectel"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++
++
+ 			(property "MF" "Quectel"
+ 				(at 0 0 0)
+ 				(effects
+@@ -5084,7 +5124,7 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Datasheet" ""
++			(property "Datasheet" "https://www.amphenol-cs.com/product/g85d1160022hhr.html"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -5102,6 +5142,16 @@
+ 					(hide yes)
+ 				)
+ 			)
++			(property "MPN" "G85D1160022HHR"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++
+ 			(property "PARTREV" "AX3"
+ 				(at 0 0 0)
+ 				(effects
+@@ -6229,7 +6279,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://www.amphenol-cs.com/product/g85d1160022hhr.html"
+ 			(at 135.89 50.8 0)
+ 			(effects
+ 				(font
+@@ -6247,6 +6297,16 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MPN" "G85D1160022HHR"
++			(at 135.89 50.8 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
+ 		(property "PARTREV" "AX3"
+ 			(at 135.89 50.8 0)
+ 			(effects
+@@ -6362,7 +6422,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://www.quectel.com/content/uploads/2024/03/Quectel_EG25-G_LTE_Standard_Specification_V1.6-1-1.pdf"
+ 			(at 226.06 123.19 0)
+ 			(effects
+ 				(font
+@@ -6380,6 +6440,26 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MPN" "EG25GGC-128-SGNS"
++			(at 226.06 123.19 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++		(property "MANUFACTURER" "Quectel"
++			(at 226.06 123.19 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
++
+ 		(property "MF" "Quectel"
+ 			(at 226.06 123.19 0)
+ 			(effects
+@@ -6948,7 +7028,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://www.quectel.com/content/uploads/2024/03/Quectel_EG25-G_LTE_Standard_Specification_V1.6-1-1.pdf"
+ 			(at 95.25 123.19 0)
+ 			(effects
+ 				(font
+@@ -6966,6 +7046,26 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MPN" "EG25GGC-128-SGNS"
++			(at 95.25 123.19 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++		(property "MANUFACTURER" "Quectel"
++			(at 95.25 123.19 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
++
+ 		(property "MF" "Quectel"
+ 			(at 95.25 123.19 0)
+ 			(effects
+@@ -7467,7 +7567,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://www.quectel.com/product/lte-ec25-series/"
+ 			(at 323.85 71.12 0)
+ 			(effects
+ 				(font
+@@ -7486,6 +7586,26 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MPN" "EC25VFA-512-STD"
++			(at 323.85 71.12 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++		(property "MANUFACTURER" "Quectel"
++			(at 323.85 71.12 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
++
+ 		(property "MF" "Quectel"
+ 			(at 323.85 71.12 0)
+ 			(effects
+@@ -7987,7 +8107,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://www.quectel.com/content/uploads/2024/03/Quectel_EG25-G_LTE_Standard_Specification_V1.6-1-1.pdf"
+ 			(at 160.02 123.19 0)
+ 			(effects
+ 				(font
+@@ -8005,6 +8125,26 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MPN" "EG25GGC-128-SGNS"
++			(at 160.02 123.19 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++		(property "MANUFACTURER" "Quectel"
++			(at 160.02 123.19 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
++
+ 		(property "MF" "Quectel"
+ 			(at 160.02 123.19 0)
+ 			(effects
