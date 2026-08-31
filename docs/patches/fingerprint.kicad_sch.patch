@@ -1,0 +1,72 @@
+--- a/EDA-kicad/fingerprint.kicad_sch
++++ b/EDA-kicad/fingerprint.kicad_sch
+@@ -139,7 +139,7 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Datasheet" "1-2328702-0"
++			(property "Datasheet" "https://www.te.com/en/product-1-2328702-0.html"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -158,6 +158,26 @@
+ 					(hide yes)
+ 				)
+ 			)
++			(property "MPN" "1-2328702-0"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++			(property "MANUFACTURER" "TE Connectivity"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++
++
+ 			(property "ki_keywords" "1-2328702-0"
+ 				(at 0 0 0)
+ 				(effects
+@@ -4501,7 +4521,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" "1-2328702-0"
++		(property "Datasheet" "https://www.te.com/en/product-1-2328702-0.html"
+ 			(at 129.54 93.98 0)
+ 			(effects
+ 				(font
+@@ -4515,6 +4535,24 @@
+ 			(at 129.54 93.98 0)
+ 			(effects
+ 				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++		(property "MPN" "1-2328702-0"
++			(at 129.54 93.98 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++		(property "MANUFACTURER" "TE Connectivity"
++			(at 129.54 93.98 0)
++			(effects
++				(font
+ 					(size 1.27 1.27)
+ 				)
+ 				(hide yes)

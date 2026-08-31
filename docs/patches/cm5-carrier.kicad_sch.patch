@@ -1,0 +1,80 @@
+--- a/EDA-kicad/cm5-carrier.kicad_sch
++++ b/EDA-kicad/cm5-carrier.kicad_sch
+@@ -40,7 +40,7 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Datasheet" ""
++			(property "Datasheet" "https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf"
+ 				(at 142.24 -26.67 0)
+ 				(effects
+ 					(font
+@@ -58,6 +58,16 @@
+ 					(hide yes)
+ 				)
+ 			)
++			(property "MANUFACTURER" "Raspberry Pi"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++
+ 			(property "Field4" "Amphenol"
+ 				(at 0 0 0)
+ 				(effects
+@@ -21826,7 +21836,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf"
+ 			(at 406.4 161.29 0)
+ 			(effects
+ 				(font
+@@ -21844,6 +21854,16 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MANUFACTURER" "Raspberry Pi"
++			(at 264.16 134.62 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
+ 		(property "Field4" "Amphenol"
+ 			(at 403.86 67.31 0)
+ 			(effects
+@@ -26093,7 +26113,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf"
+ 			(at 419.1 156.21 0)
+ 			(effects
+ 				(font
+@@ -26111,6 +26131,16 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MANUFACTURER" "Raspberry Pi"
++			(at 276.86 129.54 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
+ 		(property "Field4" "Amphenol"
+ 			(at 274.32 67.31 0)
+ 			(effects

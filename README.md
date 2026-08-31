@@ -17,12 +17,13 @@ We are currently in the development phase, progress is documented here and on th
 4. **[SPIRIT wiki](https://github.com/V3lectronics/SPIRIT/wiki)**
 5. **[Community](https://github.com/V3lectronics/SPIRIT/wiki/Community)**
 6. **[Contribution guide](https://github.com/V3lectronics/SPIRIT/blob/main/CONTRIBUTING.md)**
-7. **[Parts list](https://github.com/V3lectronics/SPIRIT/wiki/Parts-list)**
-8. **[Cost](https://github.com/V3lectronics/SPIRIT/wiki/Cost)**
+7. **[Parts list](https://github.com/V3lectronics/SPIRIT/wiki/Parts-list)** — working copy: [docs/PARTS.md](docs/PARTS.md)
+8. **[Cost](https://github.com/V3lectronics/SPIRIT/wiki/Cost)** — working copy: [docs/COST.md](docs/COST.md)
 9. **[Ethical and environmental concerns](https://github.com/V3lectronics/SPIRIT/wiki/Ethical-and-environmental-concerns)**
 10. **[Compliance and legality](https://github.com/V3lectronics/SPIRIT/wiki/Compliance-and-legality)**
-11. **[DIY build guide](https://github.com/V3lectronics/SPIRIT/wiki/DIY-build-guide)** _Coming soon!!!_
+11. **[DIY build guide](https://github.com/V3lectronics/SPIRIT/wiki/DIY-build-guide)** _Coming soon!!!_ — draft in this fork: [docs/DIY-BUILD-GUIDE.md](docs/DIY-BUILD-GUIDE.md)
 12. **[Resources](https://github.com/barbarjan/SPIRIT#resources)**
+13. **[Fork documentation](docs/README.md)** (parts list, cost estimate, add-ons standard, annotation tracker)
 
 # Progress
 
@@ -52,5 +53,3 @@ We are currently in the development phase, progress is documented here and on th
 - [Rpi CM5 datasheet](https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf)
 - [Rpi CM4 datasheet](https://datasheets.raspberrypi.com/cm4/cm4-datasheet.pdf)
 - [Rpi CM5 and CM 4 useful interactive pinout](https://atctwo.net/projects/pinout/index.html)
-
-

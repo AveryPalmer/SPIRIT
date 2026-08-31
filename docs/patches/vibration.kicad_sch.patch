@@ -1,0 +1,153 @@
+--- a/EDA-kicad/vibration.kicad_sch
++++ b/EDA-kicad/vibration.kicad_sch
+@@ -186,7 +186,7 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Datasheet" ""
++			(property "Datasheet" "https://www.rectron.com/public/product_datasheets/1n4001w-1n4007w.pdf"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -204,6 +204,16 @@
+ 					(hide yes)
+ 				)
+ 			)
++			(property "MPN" "1N4007W-T"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++
+ 			(property "Manufacturer_Name" "Rectron"
+ 				(at 0 0 0)
+ 				(effects
+@@ -638,7 +648,7 @@
+ 					)
+ 				)
+ 			)
+-			(property "Value" ""
++			(property "Value" "BSS816NW"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -655,7 +665,7 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Datasheet" ""
++			(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss816nw-ds-en.pdf"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -664,7 +674,25 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Description" ""
++			(property "Description" "Infineon OptiMOS N-channel 20V 1.4A SOT-323 MOSFET"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++			(property "MPN" "BSS816NWH6327XTSA1"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++			(property "MANUFACTURER" "Infineon"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -673,6 +701,8 @@
+ 					(hide yes)
+ 				)
+ 			)
++
++
+ 			(symbol "gpio-driver-transistor-BSS816NWH6327XTSA1_0_1"
+ 				(polyline
+ 					(pts
+@@ -2308,7 +2338,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://www.rectron.com/public/product_datasheets/1n4001w-1n4007w.pdf"
+ 			(at 163.83 82.55 0)
+ 			(effects
+ 				(font
+@@ -2326,6 +2356,16 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MPN" "1N4007W-T"
++			(at 163.83 82.55 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
+ 		(property "Manufacturer_Name" "Rectron"
+ 			(at 163.83 82.55 0)
+ 			(effects
+@@ -2773,7 +2813,7 @@
+ 				(justify left)
+ 			)
+ 		)
+-		(property "Value" "~"
++		(property "Value" "BSS816NW"
+ 			(at 191.77 112.7732 0)
+ 			(effects
+ 				(font
+@@ -2791,7 +2831,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-bss816nw-ds-en.pdf"
+ 			(at 176.53 106.68 0)
+ 			(effects
+ 				(font
+@@ -2800,7 +2840,25 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Description" ""
++		(property "Description" "Infineon OptiMOS N-channel 20V 1.4A SOT-323 MOSFET"
++			(at 176.53 106.68 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++		(property "MPN" "BSS816NWH6327XTSA1"
++			(at 176.53 106.68 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++		(property "MANUFACTURER" "Infineon"
+ 			(at 176.53 106.68 0)
+ 			(effects
+ 				(font
