@@ -38,7 +38,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "TL3330AF260QG"
+			(property "Datasheet" "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch/"
 				(at 0 3.81 0)
 				(effects
 					(font
@@ -48,7 +48,25 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "E-Switch TL3330 SMT right-angle tactile switch, SPST-NO, 50mA @ 12VDC, 260gf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "TL3330AF260QG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "E-Switch"
 				(at 0 0 0)
 				(effects
 					(font
@@ -206,7 +224,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "TL3330AF260QG"
+			(property "Datasheet" "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch/"
 				(at 0 3.81 0)
 				(effects
 					(font
@@ -216,7 +234,25 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "E-Switch TL3330 SMT right-angle tactile switch, SPST-NO, 50mA @ 12VDC, 260gf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "TL3330AF260QG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "E-Switch"
 				(at 0 0 0)
 				(effects
 					(font
@@ -374,7 +410,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "TL3330AF260QG"
+			(property "Datasheet" "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch/"
 				(at 0 3.81 0)
 				(effects
 					(font
@@ -384,7 +420,25 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "E-Switch TL3330 SMT right-angle tactile switch, SPST-NO, 50mA @ 12VDC, 260gf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "TL3330AF260QG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "E-Switch"
 				(at 0 0 0)
 				(effects
 					(font
@@ -542,7 +596,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "TL3330AF260QG"
+			(property "Datasheet" "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch/"
 				(at 0 3.81 0)
 				(effects
 					(font
@@ -552,7 +606,25 @@
 					(hide yes)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "E-Switch TL3330 SMT right-angle tactile switch, SPST-NO, 50mA @ 12VDC, 260gf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" "TL3330AF260QG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "E-Switch"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1046,7 +1118,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "TL3330AF260QG"
+		(property "Datasheet" "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch/"
 			(at 123.19 71.12 0)
 			(effects
 				(font
@@ -1056,7 +1128,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "E-Switch TL3330 SMT right-angle tactile switch, SPST-NO, 50mA @ 12VDC, 260gf"
+			(at 123.19 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL3330AF260QG"
+			(at 123.19 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "E-Switch"
 			(at 123.19 74.93 0)
 			(effects
 				(font
@@ -1181,7 +1271,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "TL3330AF260QG"
+		(property "Datasheet" "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch/"
 			(at 123.19 92.71 0)
 			(effects
 				(font
@@ -1191,7 +1281,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "E-Switch TL3330 SMT right-angle tactile switch, SPST-NO, 50mA @ 12VDC, 260gf"
+			(at 123.19 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL3330AF260QG"
+			(at 123.19 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "E-Switch"
 			(at 123.19 96.52 0)
 			(effects
 				(font
@@ -1252,7 +1360,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "TL3330AF260QG"
+		(property "Datasheet" "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch/"
 			(at 123.19 81.28 0)
 			(effects
 				(font
@@ -1262,7 +1370,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "E-Switch TL3330 SMT right-angle tactile switch, SPST-NO, 50mA @ 12VDC, 260gf"
+			(at 123.19 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL3330AF260QG"
+			(at 123.19 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "E-Switch"
 			(at 123.19 85.09 0)
 			(effects
 				(font
@@ -1322,7 +1448,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "TL3330AF260QG"
+		(property "Datasheet" "https://www.e-switch.com/product/tl3330-series-smt-right-angle-tactile-switch/"
 			(at 123.19 104.14 0)
 			(effects
 				(font
@@ -1332,7 +1458,25 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "E-Switch TL3330 SMT right-angle tactile switch, SPST-NO, 50mA @ 12VDC, 260gf"
+			(at 123.19 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TL3330AF260QG"
+			(at 123.19 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "E-Switch"
 			(at 123.19 107.95 0)
 			(effects
 				(font
