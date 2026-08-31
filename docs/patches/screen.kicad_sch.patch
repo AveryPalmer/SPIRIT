@@ -1,0 +1,54 @@
+--- a/EDA-kicad/screen.kicad_sch
++++ b/EDA-kicad/screen.kicad_sch
+@@ -41,7 +41,7 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Datasheet" ""
++			(property "Datasheet" "https://www.hirose.com/product/p/CL0580-5102-0-00"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -59,6 +59,16 @@
+ 					(hide yes)
+ 				)
+ 			)
++			(property "MPN" "FH72-31S-0.3SHW"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++
+ 			(property "MF" "Hirose Electric Co Ltd"
+ 				(at 0 0 0)
+ 				(effects
+@@ -3079,7 +3089,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://www.hirose.com/product/p/CL0580-5102-0-00"
+ 			(at 149.86 90.17 0)
+ 			(effects
+ 				(font
+@@ -3098,6 +3108,16 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MPN" "FH72-31S-0.3SHW"
++			(at 149.86 90.17 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
+ 		(property "MF" "Hirose Electric Co Ltd"
+ 			(at 149.86 90.17 0)
+ 			(effects
