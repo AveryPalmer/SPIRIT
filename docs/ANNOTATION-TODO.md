@@ -15,7 +15,15 @@ Issue #93 also asked for a BOM column for the full value while keeping the visib
 
 ## Done in this change (small sheets only)
 
-| Sheet | What changed | What was not guessed |
+KiCad schematic files are 25–70 KB (flashlight embeds a PNG). The GitHub write path used for this PR cannot send those blobs reliably, so the field edits are stored as `git apply` patches in [docs/patches/](patches/). Apply from the repo root:
+
+```
+git apply docs/patches/buttons.kicad_sch.patch
+git apply docs/patches/camera.kicad_sch.patch
+git apply docs/patches/flashlight.kicad_sch.patch
+```
+
+| Sheet | What the patch adds | What was not guessed |
 |---|---|---|
 | `buttons.kicad_sch` | Datasheet URL, MPN `TL3330AF260QG`, manufacturer E-Switch on SW2–SW5 | — |
 | `camera.kicad_sch` | Datasheet URL, MPN `F52Q-1A7H1-11015`, manufacturer Amphenol on U6 | — |
@@ -112,6 +120,6 @@ L1 22 µH, L2/L3/L4 2.2 µH, L5 1.0 µH, L6 1.2 µH — footprints missing.
 ## Suggested next atomic PRs (not this one)
 
 1. Flashlight U5: pick a stocking Lumileds 1 W flash LED, add symbol/footprint/step if the current footprint does not match.
-2. Buttons already annotated — stop.
+2. Apply `docs/patches/*.patch` in KiCad and commit the resulting `.kicad_sch` files.
 3. One power-rail worth of passives **after** #91, copying the `1K-05W-0805-RES_ERJ…` pattern, Panasonic then Yageo, 0805 preferred per CONTRIBUTING.md.
 4. Delete or DNP the extra LTE symbol (U9 or the 128-SGNS U1).
