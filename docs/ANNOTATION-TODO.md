@@ -27,9 +27,18 @@ Buttons, camera, and flashlight Datasheet/MPN/Manufacturer fields are already pr
 
 Datasheet/MPN/Manufacturer filled only where the part was already identified in the schematic, symbol name, Value, or lib_id. Power (`#91` IN PROGRESS) and audio (`#19` IN PROGRESS) were not edited. Dual LTE symbols U1 and U9 were left in place.
 
-Small sheets were written directly. Larger sheets are `git apply` patches in [docs/patches/](patches/).
+This round’s schematic field edits are `git apply` patches in [docs/patches/](patches/) (the write path cannot send 25–70 KB+ `.kicad_sch` blobs). Apply from the repo root:
 
-| Sheet | What was added | What was not guessed |
+```
+git apply docs/patches/vibration.kicad_sch.patch
+git apply docs/patches/GSM-GPS.kicad_sch.patch
+git apply docs/patches/USB-C.kicad_sch.patch
+git apply docs/patches/screen.kicad_sch.patch
+git apply docs/patches/fingerprint.kicad_sch.patch
+git apply docs/patches/cm5-carrier.kicad_sch.patch
+```
+
+| Sheet | What the patch adds | What was not guessed |
 |---|---|---|
 | `vibration.kicad_sch` | Q2: lib_id is `gpio-driver-transistor-BSS816NWH6327XTSA1` (same as flashlight Q1), so Value `BSS816NW`, MPN `BSS816NWH6327XTSA1`, Infineon datasheet copied. D2: MP is `1N4007W`, Rectron datasheet URL + MPN `1N4007W-T` from `Manufacturer_Part_Number`. | — |
 | `GSM-GPS.kicad_sch` | U1 Quectel EG25-G spec PDF (MPN already in Value). U9 Quectel EC25 series product page (MPN already in Value). J3 official Amphenol product page (Value is `SIM-G85D1160022HHR`, not Quectel). | Dual LTE U1 (`EG25GGC-128-SGNS`) and U9 (`EC25VFA-512-STD`) both remain. |
@@ -38,15 +47,6 @@ Small sheets were written directly. Larger sheets are `git apply` patches in [do
 | `fingerprint.kicad_sch` | J4: TE P/N `1-2328702-0` moved into MPN; Datasheet is the TE product page. | — |
 | `cm5-carrier.kicad_sch` | Module1 datasheet `https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf`. | No CM5 SKU (Value is only `ComputeModule5-CM5`). R1 lib_id is `SPIRIT-components:thermistor`, not `thermistor-ERT-JZEG103FA` (that symbol exists as a separate unused library file). C1–C4 voltage not filled. |
 | flashlight U5 | — | Exact Lumileds MPN still unknown |
-
-Apply remaining large-sheet patches from the repo root:
-
-```
-git apply docs/patches/GSM-GPS.kicad_sch.patch
-git apply docs/patches/USB-C.kicad_sch.patch
-git apply docs/patches/fingerprint.kicad_sch.patch
-git apply docs/patches/cm5-carrier.kicad_sch.patch
-```
 
 ## Passives that already have a usable full value
 
@@ -132,5 +132,5 @@ L1 22 µH, L2/L3/L4 2.2 µH, L5 1.0 µH, L6 1.2 µH — footprints missing.
 ## Suggested next atomic PRs (not this one)
 
 1. Flashlight U5: pick a stocking Lumileds 1 W flash LED, add symbol/footprint/step if the current footprint does not match.
-2. Apply remaining `docs/patches/{GSM-GPS,USB-C,fingerprint,cm5-carrier}.kicad_sch.patch` in KiCad if those sheets were not rewritten on the branch.
+2. Apply `docs/patches/{vibration,GSM-GPS,USB-C,screen,fingerprint,cm5-carrier}.kicad_sch.patch` in KiCad and commit the resulting `.kicad_sch` files.
 3. One power-rail worth of passives **after** #91, copying the `1K-05W-0805-RES_ERJ…` pattern, Panasonic then Yageo, 0805 preferred per CONTRIBUTING.md.
