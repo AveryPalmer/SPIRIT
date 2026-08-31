@@ -13,21 +13,40 @@ Gold-standard style already used on several passives:
 
 Issue #93 also asked for a BOM column for the full value while keeping the visible Value short. The project BOM preset now has MPN and Manufacturer columns; a `FullValue` field can be added per-symbol later without changing the drawn Value.
 
-## Done in this change (small sheets only)
+## Done on `finish-dev` (applied to `.kicad_sch`, not only patches)
 
-KiCad schematic files are 25–70 KB (flashlight embeds a PNG). The GitHub write path used for this PR cannot send those blobs reliably, so the field edits are stored as `git apply` patches in [docs/patches/](patches/). Apply from the repo root:
+Buttons, camera, and flashlight Datasheet/MPN/Manufacturer fields are already present on the schematic sheets on this branch (not waiting on `git apply`).
 
-```
-git apply docs/patches/buttons.kicad_sch.patch
-git apply docs/patches/camera.kicad_sch.patch
-git apply docs/patches/flashlight.kicad_sch.patch
-```
-
-| Sheet | What the patch adds | What was not guessed |
+| Sheet | Applied on the sheet | What was not guessed |
 |---|---|---|
 | `buttons.kicad_sch` | Datasheet URL, MPN `TL3330AF260QG`, manufacturer E-Switch on SW2–SW5 | — |
 | `camera.kicad_sch` | Datasheet URL, MPN `F52Q-1A7H1-11015`, manufacturer Amphenol on U6 | — |
 | `flashlight.kicad_sch` | Q1 value/MPN/datasheet from symbol name `BSS816NWH6327XTSA1`; R2 explicit MPN `ERJP06J102V` already encoded in Value; U5 manufacturer Lumileds | **U5 exact LED MPN still unknown** |
+
+## Done this round (identified parts only)
+
+Datasheet/MPN/Manufacturer filled only where the part was already identified in the schematic, symbol name, Value, or lib_id. Power (`#91` IN PROGRESS) and audio (`#19` IN PROGRESS) were not edited. Dual LTE symbols U1 and U9 were left in place.
+
+Small sheets were written directly. Larger sheets are `git apply` patches in [docs/patches/](patches/).
+
+| Sheet | What was added | What was not guessed |
+|---|---|---|
+| `vibration.kicad_sch` | Q2: lib_id is `gpio-driver-transistor-BSS816NWH6327XTSA1` (same as flashlight Q1), so Value `BSS816NW`, MPN `BSS816NWH6327XTSA1`, Infineon datasheet copied. D2: MP is `1N4007W`, Rectron datasheet URL + MPN `1N4007W-T` from `Manufacturer_Part_Number`. | — |
+| `GSM-GPS.kicad_sch` | U1 Quectel EG25-G spec PDF (MPN already in Value). U9 Quectel EC25 series product page (MPN already in Value). J3 official Amphenol product page (Value is `SIM-G85D1160022HHR`, not Quectel). | Dual LTE U1 (`EG25GGC-128-SGNS`) and U9 (`EC25VFA-512-STD`) both remain. |
+| `USB-C.kicad_sch` | J2 Hirose CX90MW9-24P1 datasheet (MPN-like Value). | TVS-PUSB2 Value is `~` — skipped. |
+| `screen.kicad_sch` | DIS1 Hirose FH72-31S-0.3SHW datasheet (MP already present). | — |
+| `fingerprint.kicad_sch` | J4: TE P/N `1-2328702-0` moved into MPN; Datasheet is the TE product page. | — |
+| `cm5-carrier.kicad_sch` | Module1 datasheet `https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf`. | No CM5 SKU (Value is only `ComputeModule5-CM5`). R1 lib_id is `SPIRIT-components:thermistor`, not `thermistor-ERT-JZEG103FA` (that symbol exists as a separate unused library file). C1–C4 voltage not filled. |
+| flashlight U5 | — | Exact Lumileds MPN still unknown |
+
+Apply remaining large-sheet patches from the repo root:
+
+```
+git apply docs/patches/GSM-GPS.kicad_sch.patch
+git apply docs/patches/USB-C.kicad_sch.patch
+git apply docs/patches/fingerprint.kicad_sch.patch
+git apply docs/patches/cm5-carrier.kicad_sch.patch
+```
 
 ## Passives that already have a usable full value
 
@@ -98,28 +117,20 @@ L1 22 µH, L2/L3/L4 2.2 µH, L5 1.0 µH, L6 1.2 µH — footprints missing.
 | U11 | BQ25792RQMR | MPN in Value, manufacturer present, datasheet URL empty. |
 | U2 | TPS650250RHBR | MPN in Value, datasheet empty. Footprint name says `IC_ADS125H01IRHBT` — possible footprint/symbol mismatch. |
 
-## TODO — other sheets (#64 style: datasheet + MPN, skip resistor/cap datasheets)
+## TODO — remaining gaps
 
 | Sheet | Ref | Missing |
 |---|---|---|
 | flashlight | U5 | Exact Lumileds MPN (datasheet URL is a generic Lumileds asset) |
-| vibration | Q2 | Value `~`; likely same BSS816NW family as flashlight Q1 — **do not assume without checking the symbol lib_id** |
-| vibration | D2 | MP `1N4007W` present; Datasheet field empty (URL lives on SnapEDA extras) |
 | audio | U7 | Datasheet URL empty (MPN in Value). Sheet is IN PROGRESS (#19) — leave to that work. |
 | audio | MK1 | Datasheet is a DigiKey media URL; MP is SPH0645LM4H-B |
-| GSM-GPS | U1 vs U9 | Two LTE modules on one sheet. Need a single EG25GGB-256-SGNS and datasheet URL. |
-| GSM-GPS | J3 | MPN in Value, datasheet empty |
-| USB-C | J2 | MPN-like Value, datasheet empty |
+| GSM-GPS | U1 vs U9 | Two LTE modules still on one sheet (`EG25GGC-128-SGNS` and `EC25VFA-512-STD`). Documented only; not deleted. |
 | USB-C | TVS-PUSB2 | Value `~` |
-| screen | DIS1 | MP present; datasheet empty |
-| fingerprint | J4 | Datasheet field is the TE P/N `1-2328702-0`, not a URL; no MPN field |
-| cm5-carrier | Module1 | No CM5 SKU / datasheet `https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf` |
-| cm5-carrier | C1–C4 | `0.33 µF coupling cap` — no voltage, USB-C usually wants 10 V+ C0G/NP0; **do not fill without the USB maintainer** |
-| cm5-carrier | R1 | Value `thermistor` only; library has `thermistor-ERT-JZEG103FA` which may be the intended MPN |
+| cm5-carrier | C1–C4 | `0.33 µF coupling cap` — no voltage; **do not fill without the USB maintainer** |
+| cm5-carrier | R1 | Value `thermistor` only; lib_id is `SPIRIT-components:thermistor`. Library also has unused `thermistor-ERT-JZEG103FA.kicad_sym` — not this symbol, MPN not copied. |
 
 ## Suggested next atomic PRs (not this one)
 
 1. Flashlight U5: pick a stocking Lumileds 1 W flash LED, add symbol/footprint/step if the current footprint does not match.
-2. Apply `docs/patches/*.patch` in KiCad and commit the resulting `.kicad_sch` files.
+2. Apply remaining `docs/patches/{GSM-GPS,USB-C,fingerprint,cm5-carrier}.kicad_sch.patch` in KiCad if those sheets were not rewritten on the branch.
 3. One power-rail worth of passives **after** #91, copying the `1K-05W-0805-RES_ERJ…` pattern, Panasonic then Yageo, 0805 preferred per CONTRIBUTING.md.
-4. Delete or DNP the extra LTE symbol (U9 or the 128-SGNS U1).
