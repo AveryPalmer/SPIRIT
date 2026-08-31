@@ -14,18 +14,20 @@ These patches add Datasheet URLs, MPN, and Manufacturer fields. They do **not** 
 | flashlight | R2 | `ERJP06J102V` (already encoded in Value `1K-05W-0805-RES_ERJP06J102V`) | skipped (resistors per #64) |
 | flashlight | U5 | **not filled** | existing Lumileds URL kept; exact LED MPN unknown |
 
-## Large sheets (apply if the `.kicad_sch` was not rewritten)
+## This round (apply against current `finish-dev`)
 
-KiCad files above ~70 KB may be stored as patches instead of rewritten blobs. Apply from the repository root against current `finish-dev`:
+Apply from the repository root:
 
 ```
+git apply docs/patches/vibration.kicad_sch.patch
 git apply docs/patches/GSM-GPS.kicad_sch.patch
 git apply docs/patches/USB-C.kicad_sch.patch
+git apply docs/patches/screen.kicad_sch.patch
 git apply docs/patches/fingerprint.kicad_sch.patch
 git apply docs/patches/cm5-carrier.kicad_sch.patch
 ```
 
-`vibration.kicad_sch` and `screen.kicad_sch` are small enough to rewrite on the branch; use the matching patch only if those files were not updated.
+Then open the sheets in KiCad so the schematic and any cached library copies stay in sync. Do not apply to a dirty tree.
 
 | Sheet | Ref | MPN | Datasheet |
 |---|---|---|---|
