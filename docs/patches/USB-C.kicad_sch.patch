@@ -1,0 +1,54 @@
+--- a/EDA-kicad/USB-C.kicad_sch
++++ b/EDA-kicad/USB-C.kicad_sch
+@@ -857,7 +857,7 @@
+ 					(hide yes)
+ 				)
+ 			)
+-			(property "Datasheet" ""
++			(property "Datasheet" "https://www.hirose.com/product/p/CL0480-1041-0-00"
+ 				(at 0 0 0)
+ 				(effects
+ 					(font
+@@ -875,6 +875,16 @@
+ 					(hide yes)
+ 				)
+ 			)
++			(property "MPN" "CX90MW9-24P1"
++				(at 0 0 0)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++					(hide yes)
++				)
++			)
++
+ 			(property "PARTREV" "24.05.01"
+ 				(at 0 0 0)
+ 				(effects
+@@ -6871,7 +6881,7 @@
+ 				(hide yes)
+ 			)
+ 		)
+-		(property "Datasheet" ""
++		(property "Datasheet" "https://www.hirose.com/product/p/CL0480-1041-0-00"
+ 			(at 115.57 102.87 0)
+ 			(effects
+ 				(font
+@@ -6889,6 +6899,16 @@
+ 				(hide yes)
+ 			)
+ 		)
++		(property "MPN" "CX90MW9-24P1"
++			(at 115.57 102.87 0)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(hide yes)
++			)
++		)
++
+ 		(property "PARTREV" "24.05.01"
+ 			(at 115.57 102.87 0)
+ 			(effects
